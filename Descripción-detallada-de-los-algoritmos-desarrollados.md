@@ -43,4 +43,22 @@ loop
                                 add neighbour to OPEN
 ```
 # Algoritmo genético
-
+Este algoritmo esta inspirado en el proceso de seleccion natural que pertenece a la clase mas amplia de algoritmos evolutivos. Se utilizan para generar soluciones de alta calidad, optimizar y buscar soluciones de problemas basandonos en operadores biologicos como mutacion, seleccion, cruce, poblacion, etc.
+La evolución generalmente comienza a partir de una población de individuos generados aleatoriamente y es un proceso iterativo , con la población en cada iteración llamada generación . En cada generación, se evalúa la aptitud de cada individuo de la población. Los individuos más aptos se seleccionan estocásticamente de la población actual, y el genoma de cada individuo se modifica ( recombina y posiblemente muta al azar) para formar una nueva generación. La nueva generación de soluciones candidatas se utiliza luego en la siguiente iteración del algoritmo.. Por lo general, el algoritmo termina cuando se ha producido un número máximo de generaciones o se ha alcanzado un nivel de aptitud satisfactorio para la población.
+```
+typedef struct {
+    int genotipo[LONG_COD];
+    double aptitud;
+} Individuo;
+ 
+double fitness (double, double);
+int generarBinario (void);
+Individuo generarIndividuo (void);
+Individuo * generarPoblacion (void);
+Individuo * seleccionTorneos(Individuo * pob);
+void mutacionHijos (Individuo *);
+void cruzarSeleccion (Individuo *);
+Individuo elite(Individuo *);
+void imprimePoblacion (Individuo *);
+void imprimeGenotipo(Individuo);
+```
