@@ -2,7 +2,8 @@
 Este algoritmo consiste en probar distintas sequencias de decisiones hasta encontrar una que satisfaga las condiciones que se estén buscando. Con este algoritmo recursivo, se van probando y eliminando posibilidades hasta encontrar la solución o soluciones.
 
 Pseudocódigo:
-```void findSolutions(n, other params) :
+```python
+void findSolutions(n, other params) :
     if (found a solution) :
         solutionsFound = solutionsFound + 1;
         displaySolution();
